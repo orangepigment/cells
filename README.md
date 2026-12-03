@@ -16,10 +16,16 @@ A simple [life-like cellular automaton](https://en.wikipedia.org/wiki/Life-like_
 - [ ] Ability to toggle cell state via a mouse click
 - [ ] Dumping current state to a file
 
+## Building locally
+
+```bash
+cargo build --release
+```
+
 ## Usage
 
 ```bash
-cargo run
+cells
 ```
 
 ### Choosing simulation rules
@@ -27,7 +33,7 @@ cargo run
 Rules can be passed as a string in Golly/RLE format. Defaults to Conway's Game of Life 'B3/S23'.
 
 ```bash
-cargo run -- --rules 'B2/S23'
+cells --rules 'B2/S23'
 ```
 
 Rules' [notation](https://en.wikipedia.org/wiki/Life-like_cellular_automaton#Notation_for_rules):
@@ -45,7 +51,7 @@ An automaton will be initialized with a grid of `H` height, `W` width, alive cel
 See [examples/blinker.cells](./examples/blinker.cells) for example.
 
 ```bash
-cargo run -- --cells-file examples/blinker.cells
+cells --cells-file examples/blinker.cells
 ```
 
 ### Choosing different color for cells
